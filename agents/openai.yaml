@@ -1,0 +1,7 @@
+interface:
+  display_name: "Generate 2D Assets Clean Align"
+  short_description: "Unified 2D sprites, prop packs, maps, cleanup, alignment, previews, and scene metadata."
+  default_prompt: "Use $generate2d-assets-clean-align for 2D game sprites, prop packs, maps, side-scroller stages, cleanup/alignment, transparent exports, previews, collision metadata, and engine-ready scene hooks; route requests to sprite_lane, map_lane, or combined_lane; use built-in image_gen for raw creative art and deterministic scripts only for processing."
+
+policy:
+  allow_implicit_invocation: true
